@@ -2,12 +2,12 @@
 
 For end-users and especially report designers, the product aims to be **self-documented** as a description is displayed for each field edited.
 
-**Quick start guides**  for building reports are available at the [url:Seal Report|http://www.sealreport.org] Web site.
+**Quick start guides**  for building reports are available at the [Seal Report](http://www.sealreport.org) Web site.
 
-Use the [url:Seal Report forum|http://forum.sealreport.org] to get free support, information and hints on the product.
+Use the [Seal Report forum](http://forum.sealreport.org) to get free support, information and hints on the product.
 
 ## Overview
-[image:overviewSeal.png]
+![Seal Overview](http://sealreport.org/Images/overviewSeal.png)
 
 ## Main Entities: Repository and Reports
 The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.
@@ -30,8 +30,7 @@ Seal Report is composed of the Server Manager application, the Report Designer a
 * The **Task Scheduler** (a console application) is invoked by the Windows Task Scheduler to schedule report execution on a Device (folder or email).
 
 ## Report Model Class Diagram
-[image:sealClassDiagram.png]
-
+![Seal Class Diagram](http://sealreport.org/Images/sealClassDiagram.png)
 
 ## Repository and Security Class Diagram
-[image:repositoryClassDiagram.png]
+![Repository Class Diagram](http://sealreport.org/Images/repositoryClassDiagram.png)
