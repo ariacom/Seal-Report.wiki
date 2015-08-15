@@ -1,4 +1,4 @@
-#Work in progress
+##Work in progress...
 
 For end-users and especially report designers, the product aims to be **self-documented** as a description is displayed for each field edited.
 
