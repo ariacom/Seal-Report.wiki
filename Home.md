@@ -10,8 +10,8 @@ Use the [Seal Report forum](http://forum.sealreport.org) to get free support, in
 ![Seal Overview](http://sealreport.org/Images/overviewSeal.png)
 
 ## Main Entities: Repository and Reports
-The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.
-In addition, the repository contains extra folders for the Settings (configuration and dictionary for translations), the Views (used to render report result), the Security (configuration and providers) and the Themes (used for choosing basic colors).
+The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.  
+In addition, the repository contains extra folders for the Settings (configuration and dictionary for translations), the Views (used to render report result), the Security (configuration and providers) and the Themes (used for choosing basic colors).  
 The repository root folder is located in "C:\ProgramData\Seal Report Repository".
 
 A report is composed of Data Sources, Models, Views and optional Tasks, Outputs and Schedules.
@@ -28,6 +28,35 @@ Seal Report is composed of the Server Manager application, the Report Designer a
 * The **Report Designer** application edits and executes reports.
 * The **Web Report Server** (a MVC4 Web application published on IIS) allows the end-users to execute the report published from the Web.
 * The **Task Scheduler** (a console application) is invoked by the Windows Task Scheduler to schedule report execution on a Device (folder or email).
+
+##Report Execution Steps
+
+####Step 1: Execute Report Tasks
+Tasks are executed sequentially (SQL or C# Script) from the first to the last.
+	
+####Step 2: Build Models
+Models are executed in parallel (one model per thread).   
+For each model:  
+* Fill the model result table (_**DataTable**_)  
+    If SQL Source: Build SQL and query the database  
+    If No SQL Source: Build table definition using table source '_Definition Script_' and load it using either  the table source '_Default Load Script_' or the model '_Load Script_'  
+* Build the model pages: Create the pages (_**ResultPage**_) containing the page table (_**ResultTable**_) and data table (_**ResultTable**_)
+* Create the model Summary Table (_**ResultTable**_) 
+* Process the totals in the result tables
+* Handle the '_Cell Script_' for each cell (_**ResultCell**_) in the Data tables and then in the Summary table.
+* Calculate the series (this involves calls to '_Cell Script_' if any)
+* Perform final sort.
+* If any, execute the model '_Final Script_'
+ 			
+####Step 3: Render Views
+Render recursively report views from the first Report View to generate the result.
+
+####Step 4: Process Output
+If any, process the output defined for the execution
+* Check if the '_Pre Execution Script_' returns '0' or option to cancel if no records
+* Execute the output on the selected Device
+* Execute the '_Post Execution Script_'  
+
 
 ## Report Model Class Diagram
 ![Seal Class Diagram](http://sealreport.org/Images/sealClassDiagram.png)
