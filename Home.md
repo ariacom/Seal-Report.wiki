@@ -32,5 +32,8 @@ Seal Report is composed of the Server Manager application, the Report Designer a
 ## Report Model Class Diagram
 ![Seal Class Diagram](http://sealreport.org/Images/sealClassDiagram.png)
 
+## Report Result Class Diagram
+![Repository Class Diagram](http://sealreport.org/Images/resultClassDiagram.png)
+
 ## Repository and Security Class Diagram
 ![Repository Class Diagram](http://sealreport.org/Images/repositoryClassDiagram.png)
