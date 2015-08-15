@@ -1,14 +1,3 @@
-**Work in progress...**
-
-For end-users and especially report designers, the product aims to be **self-documented** as a description is displayed for each field edited.
-
-**Quick start guides**  for building reports are available at the [Seal Report](http://www.sealreport.org) Web site.
-
-Use the [Seal Report forum](http://forum.sealreport.org) to get free support, information and hints on the product.
-
-## Overview
-![Seal Overview](http://sealreport.org/Images/overviewSeal.png)
-
 ## Main Entities: Repository and Reports
 The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.
 In addition, the repository contains extra folders for the Settings (configuration and dictionary for translations), the Views (used to render report result), the Security (configuration and providers) and the Themes (used for choosing basic colors).
