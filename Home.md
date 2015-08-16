@@ -7,7 +7,7 @@ Use the [Seal Report forum](http://forum.sealreport.org) to get free support, in
 ## Overview
 ![Seal Overview](http://sealreport.org/Images/overviewSeal.png)
 
-## Main Entities: Repository and Reports
+## Main Entities: Repository and Reports 
 The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.  
 In addition, the repository contains extra folders for the Settings (configuration and dictionary for translations), the Views (used to render report result), the Security (configuration and providers) and the Themes (used for choosing basic colors).  
 The repository root folder is located in "C:\ProgramData\Seal Report Repository".
