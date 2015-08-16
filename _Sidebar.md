@@ -1,1 +1,1 @@
-![Seal Overview](http://sealreport.org/Images/logo.jpg)
+<a href="http://sealreport.org" target=_blank> ![Seal Overview](http://sealreport.org/Images/logo.jpg)</a>
