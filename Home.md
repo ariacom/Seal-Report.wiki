@@ -1,5 +1,3 @@
-##Work in progress...
-
 For end-users and especially report designers, the product aims to be **self-documented** as a description is displayed for each field edited.
 
 **Quick start guides**  for building reports are available at the [Seal Report](http://www.sealreport.org) Web site.
