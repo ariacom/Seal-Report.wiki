@@ -60,7 +60,7 @@ If any, process the output defined for the execution
 ![Seal Class Diagram](http://sealreport.org/Images/sealClassDiagram.png)
 
 ## Report Result Class Diagram
-![Repository Class Diagram](http://sealreport.org/Images/resultClassDiagram2.png)
+![Repository Class Diagram](http://sealreport.org/Images/resultClassDiagram.png)
 
 ## Repository and Security Class Diagram
 ![Repository Class Diagram](http://sealreport.org/Images/repositoryClassDiagram.png)
