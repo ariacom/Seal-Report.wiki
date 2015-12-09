@@ -15,10 +15,10 @@ The repository root folder is located in "C:\ProgramData\Seal Report Repository"
 A report is composed of Data Sources, Models, Views and optional Tasks, Outputs and Schedules.
 The report may also reference Views Templates and Themes located in the repository.
 * **Data Sources** contain the descriptions of database connections, tables, joins and columns.
-* **Models** are used to generate ResultSet (Data Table) and Series from a single SQL Statement.
-* The **Views** are used to generate a HTML document from the Models using Razor parsing and rendering.
-* **Output** and *Schedule* may be defined to automate report generation.
-* **Taks** may be defined to perform basic SQL or Script tasks.
+* **Models** define how to generate the ResultSet (Data Table) and Series from a single SQL Statement.
+* The **Views** are used to generate a HTML document from the **Models** using Razor parsing and rendering.
+* **Output** and **Schedule** can be defined to automate report generation (e.g. Sending an Email every morning).
+* **Taks** may be defined to perform SQL or Script tasks.
 
 ## Product Components
 Seal Report is composed of the Server Manager application, the Report Designer application, the Web Report Server and the Task Scheduler.
