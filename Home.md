@@ -56,6 +56,10 @@ If any, process the output defined for the execution
 * Execute the '_Post Execution Script_'  
 
 
+## Seal Web Interface
+The Web Report Server offers a simple interface to ease the integration of Seal Report into existing Web sites.<br>
+  Check the API Description and Samples at <a href="http://demo.sealreport.org/WebInterfaceAPI.html" target="_blank">http://demo.sealreport.org/WebInterfaceAPI.html</a>
+
 ## Report Model Class Diagram
 ![Seal Class Diagram](http://sealreport.org/Images/sealClassDiagram.png)
 
