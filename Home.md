@@ -27,6 +27,12 @@ Seal Report is composed of the Server Manager application, the Report Designer a
 * The **Web Report Server** (a MVC4 Web application published on IIS) allows the end-users to execute the report published from the Web.
 * The **Task Scheduler** (a console application) is invoked by the Windows Task Scheduler to schedule report execution on a Device (folder or email).
 
+
+## Seal Web Interface
+The Web Report Server offers a simple interface to ease the integration of Seal Report into existing Web sites.<br>
+  Check the API Description and Samples at <a href="http://demo.sealreport.org/WebInterfaceAPI.html" target="_blank">http://demo.sealreport.org/WebInterfaceAPI.html</a>
+
+
 ##Report Execution Steps
 
 ####Step 1: Execute Report Tasks
@@ -54,11 +60,6 @@ If any, process the output defined for the execution
 * Check if the '_Pre Execution Script_' returns '0' or option to cancel if no records
 * Execute the output on the selected Device
 * Execute the '_Post Execution Script_'  
-
-
-## Seal Web Interface
-The Web Report Server offers a simple interface to ease the integration of Seal Report into existing Web sites.<br>
-  Check the API Description and Samples at <a href="http://demo.sealreport.org/WebInterfaceAPI.html" target="_blank">http://demo.sealreport.org/WebInterfaceAPI.html</a>
 
 ## Report Model Class Diagram
 ![Seal Class Diagram](http://sealreport.org/Images/sealClassDiagram.png)
