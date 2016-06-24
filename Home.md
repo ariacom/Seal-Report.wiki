@@ -50,7 +50,7 @@ For each model:
 * Handle the '_Cell Script_' for each cell (_**ResultCell**_) in the Data tables and then in the Summary table.
 * Calculate the series (this involves calls to '_Cell Script_' if any)
 * Perform final sort.
-* Execute any '_Final Script_' defined in models.
+* Execute any '_Final Script_' defined in the models.
  			
 ####Step 3: Render Views
 Recursively render report views from the first Report View to generate the result.
