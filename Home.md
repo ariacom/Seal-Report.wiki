@@ -18,7 +18,7 @@ The report may also reference Views Templates and Themes located in the reposito
 * **Models** define how to generate the ResultSet (Data Table) and Series from a single SQL Statement.
 * The **Views** are used to generate a HTML document from the **Models** using Razor parsing and rendering.
 * **Output** and **Schedule** can be defined to automate report generation (e.g. Sending an Email every morning).
-* **Taks** may be defined to perform SQL or Script tasks.
+* **Tasks** may be defined to perform SQL or Script tasks.
 
 ## Product Components
 Seal Report is composed of the Server Manager application, the Report Designer application, the Web Report Server and the Task Scheduler.
@@ -50,10 +50,10 @@ For each model:
 * Handle the '_Cell Script_' for each cell (_**ResultCell**_) in the Data tables and then in the Summary table.
 * Calculate the series (this involves calls to '_Cell Script_' if any)
 * Perform final sort.
-* If any, execute the model '_Final Script_'
+* Execute any '_Final Script_' defined in models.
  			
 ####Step 3: Render Views
-Render recursively report views from the first Report View to generate the result.
+Recursively render report views from the first Report View to generate the result.
 
 ####Step 4: Process Output
 If any, process the output defined for the execution
