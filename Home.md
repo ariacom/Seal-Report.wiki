@@ -27,6 +27,21 @@ Seal Report is composed of the Server Manager application, the Report Designer a
 * The **Web Report Server** (a MVC4 Web application published on IIS) allows the end-users to execute the report published from the Web.
 * The **Task Scheduler** (a console application) is invoked by the Windows Task Scheduler to schedule report execution on a Device (folder or email).
 
+## Repository Folders
+* **Assemblies:** additional DLL (*.dll) that can be referenced in all Razor scripts.
+* **Databases:** dedicated folder for local database files.
+* **Devices:** the device configurations (*.scfx) used by the report output.
+* **Logs:** the daily log files (*.txt).
+* **Reports:** the reports (*.srex), files and sub-folders published by the Web Report Server.
+* **Security:** the security defined for the Web Report Server (Security.xml) and a sub-folder containing the security providers (*.cshtml) available.
+* **Settings:** the Server configuration (Configuration.xml) and the translation files (*.csv).
+* **Sources:** the data source files (*.scfx) available for the reports.
+* **SpecialFolders:** dedicated folder to store the personal folders managed by the Web Report Server.
+* **SubReports:** the sub-reports (*.srex) referenced by an element in a data source.
+* **Themes:** the report theme configurations (*.cshtml).
+* **Views:** the view templates (*.cshtml) used by the report views with their configuration and their related JavaScript, CSS and image files.
+
+
 
 ## Seal Web Interface
 The Web Report Server offers a simple interface to ease the integration of Seal Report into existing Web sites.<br>
