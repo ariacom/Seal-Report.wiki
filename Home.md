@@ -4,6 +4,8 @@ For end-users and especially report designers, the product aims to be **self-doc
 
 Use the <a href="http://forum.sealreport.org" target=_blank>Seal Report Forum</a> to get free support, information and hints on the product.
 
+**Code samples** for report executions and web interfaces can be found in the **TestAndSamples** project of the solution.
+
 ## Overview
 ![Seal Overview](http://sealreport.org/Images/overviewSeal.png)
 
