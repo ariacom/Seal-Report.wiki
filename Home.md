@@ -26,7 +26,7 @@ The report may also reference Views Templates and Themes located in the reposito
 Seal Report is composed of the Server Manager application, the Report Designer application, the Web Report Server and the Task Scheduler.
 * The **Server Manager** application edits repository Data Sources, Devices and is used to perform administrative tasks (checking sources and reports, publishing web site).
 * The **Report Designer** application edits and executes reports.
-* The **Web Report Server** (a MVC4 Web application published on IIS) allows the end-users to execute the report published from the Web.
+* The **Web Report Server** (a MVC4 Web application published on IIS) allows the end-users to edit and execute the reports published from the Web.
 * The **Task Scheduler** (a console application) is invoked by the Windows Task Scheduler to schedule report execution on a Device (folder or email).
 
 ## Repository Folders
