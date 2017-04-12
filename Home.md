@@ -50,12 +50,12 @@ The Web Report Server offers a simple interface to ease the integration of Seal 
   Check the API Description and Samples at <a href="http://demo.sealreport.org/WebInterfaceAPI.html" target="_blank">http://demo.sealreport.org/WebInterfaceAPI.html</a>
 
 
-##Report Execution Steps
+## Report Execution Steps
 
-####Step 1: Execute Report Tasks
+#### Step 1: Execute Report Tasks
 Tasks are executed sequentially (SQL or C# Script) from the first to the last.
 	
-####Step 2: Build Models
+#### Step 2: Build Models
 Models are executed in parallel (one model per thread).   
 For each model:  
 * Fill the model result table (_**DataTable**_)  
@@ -69,10 +69,10 @@ For each model:
 * Perform final sort.
 * Execute any '_Final Script_' defined in the models.
  			
-####Step 3: Render Views
+#### Step 3: Render Views
 Recursively render report views from the first Report View to generate the result.
 
-####Step 4: Process Output
+#### Step 4: Process Output
 If any, process the output defined for the execution
 * Check if the '_Pre Execution Script_' returns '0' or option to cancel if no records
 * Execute the output on the selected Device
