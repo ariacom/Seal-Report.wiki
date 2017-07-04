@@ -59,8 +59,8 @@ Tasks are executed sequentially (SQL or C# Script) from the first to the last.
 Models are executed in parallel (one model per thread).   
 For each model:  
 * Fill the model result table (_**DataTable**_)  
-    If SQL Source: Build SQL and query the database  
-    If No SQL Source: Build table definition using table source '_Definition Script_' and load it using either  the table source '_Default Load Script_' or the model '_Load Script_'  
+    If SQL Source: Run the '_Pre Load Script_' if any, build SQL, query the database, run the '_Post Load Script_' if any.  
+    If No SQL Source: Build table definition using table source '_Definition Script_' and load it using either  the table source '_Default Load Script_' or the model '_Load Script_'.  
 * Build the model pages: Create the pages (_**ResultPage**_) containing the page table (_**ResultTable**_) and data table (_**ResultTable**_)
 * Create the model Summary Table (_**ResultTable**_) 
 * Process the totals in the result tables
