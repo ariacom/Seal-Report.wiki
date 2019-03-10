@@ -1,13 +1,13 @@
 For end-users and especially report designers, the product aims to be **self-documented** as a description is displayed for each field edited.
 
-**Quick start guides**  for building reports are available at the <a href="http://www.sealreport.org" target=_blank>Seal Report</a> Web site.
+**Quick start guides**  for building reports are available at the <a href="https:/sealreport.org" target=_blank>Seal Report</a> Web site.
 
-Use the <a href="http://forum.sealreport.org" target=_blank>Seal Report Forum</a> to get free support, information and hints on the product.
+Use the <a href="https://sealreport.org/forum" target=_blank>Seal Report Forum</a> to get free support, information and hints on the product.
 
 **Code samples** for report executions and web interfaces can be found in the **TestAndSamples** project of the solution.
 
 ## Overview
-![Seal Overview](http://sealreport.org/Images/overviewSeal.png)
+![Seal Overview](https://sealreport.org/Images/overviewSeal.png)
 
 ## Main Entities: Repository and Reports 
 The Seal Repository stores all the entities managed by Seal Report: Data Sources, Devices, and Reports.  
@@ -47,7 +47,7 @@ Seal Report is composed of the Server Manager application, the Report Designer a
 
 ## Seal Web Interface
 The Web Report Server offers a simple interface to ease the integration of Seal Report into existing Web sites.<br>
-  Check the API Description and Samples at <a href="http://demo.sealreport.org/WebInterfaceAPI.html" target="_blank">http://demo.sealreport.org/WebInterfaceAPI.html</a>
+  Check the API Description and Samples at <a href="https://sealreport.org/demo/WebInterfaceAPI.html" target="_blank">https://sealreport.org/demo/WebInterfaceAPI.html</a>
 
 
 ## Report Execution Steps
@@ -79,10 +79,10 @@ If any, process the output defined for the execution
 * Execute the '_Post Execution Script_'  
 
 ## Report Model Class Diagram
-![Seal Class Diagram](http://sealreport.org/Images/sealClassDiagram.png)
+![Seal Class Diagram](https://sealreport.org/Images/sealClassDiagram.png)
 
 ## Report Result Class Diagram
-![Repository Class Diagram](http://sealreport.org/Images/resultClassDiagram.png)
+![Repository Class Diagram](https://sealreport.org/Images/resultClassDiagram.png)
 
 ## Repository and Security Class Diagram
-![Repository Class Diagram](http://sealreport.org/Images/repositoryClassDiagram.png)
+![Repository Class Diagram](https://sealreport.org/Images/repositoryClassDiagram.png)
