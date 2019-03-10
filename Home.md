@@ -1,6 +1,6 @@
 For end-users and especially report designers, the product aims to be **self-documented** as a description is displayed for each field edited.
 
-**Quick start guides**  for building reports are available at the <a href="https:/sealreport.org" target=_blank>Seal Report</a> Web site.
+**Quick start guides**  for building reports are available at the <a href="https://sealreport.org" target=_blank>Seal Report</a> Web site.
 
 Use the <a href="https://sealreport.org/forum" target=_blank>Seal Report Forum</a> to get free support, information and hints on the product.
 
